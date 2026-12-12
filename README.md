@@ -22,6 +22,7 @@ IT support specialist working toward a career in system administration. I learn 
 ## Technical Skills
 
 - **Systems:** Windows & Linux administration (CLI troubleshooting and recovery, package management, permissions), PowerShell basics
+- **Automation & Scripting:** Python automation (file-system monitoring, event-driven workflows, regex parsing), data retention policies with automated purge, Windows Task Scheduler and startup configuration, dry-run testing and exception flagging
 - **Networking:** TCP/IP, DNS, DHCP, static addressing, VLANs, STP concepts, Cat5/6 cabling and patch panels
 - **Tools:** Wireshark, Cisco Packet Tracer, Apache, UFW, Git/GitHub
 - **Hardware:** PC building and upgrades, component troubleshooting, IP cameras / access points / switches
